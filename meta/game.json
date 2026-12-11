@@ -1,0 +1,17 @@
+{
+ "app": "秘密をさがさないで！",
+ "english_name": "My Little Secret",
+ "steam_appid": 5046430,
+ "buildid": 26160298,
+ "sha256": {
+  "MyLittleSecret_Data/resources.assets": "117436601181b277f96df265b336f4e2aa161afdcf4f1b1d572c53d5d4e5cc28",
+  "MyLittleSecret_Data/sharedassets0.assets": "9377e5820f65b728864b2c56960b38b20cfa7e3ba3abd1aa51e4520a66105ce4",
+  "MyLittleSecret_Data/level0": "5ec7e575f2492d4f31d957038a89dc55d284043746a0c060377450d966e5e08c",
+  "MyLittleSecret_Data/level1": "b9eaa7ef862377760bf2f49624594757434d4dc494ad0e1750ea1bd69d7ceff4",
+  "MyLittleSecret_Data/level2": "76b67ea09342dd56050b6f2fb5d205146d619e0ead8ec90982ad1bfea27bf1a6",
+  "MyLittleSecret_Data/level3": "b81d3ae5261b29603c37d0d4bc6d52fc31553cff712a98f92e6cd68c2bbee0b7",
+  "MyLittleSecret_Data/level4": "9414a1e56abbe8f2d96d72df0289ae9f46ab6e4108c392739b59d862434bd3e9",
+  "MyLittleSecret_Data/resources.assets.resS": "028cf74b6f521219bc8a6774e19ccf17ea6c650b6eb6352edefe5c4aef935d2d",
+  "MyLittleSecret_Data/sharedassets0.assets.resS": "e50afd963c1881ca94ab940c2cd83406ec25e74e4f3c4fad78ece668079c0001"
+ }
+}
